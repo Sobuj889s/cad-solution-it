@@ -1,21 +1,16 @@
-CAD Solution IT — Local Server & QR Guide
-=========================================
+CAD Solution IT — Final Public QR Guide
+========================================
 
-1. ACTIVE QR CODE:
-   - qr-local-test.png  (PNG image)
-   - qr-local-test.svg  (Vector SVG for print)
-   - qr-poster.html     (Printable QR Card)
-   Target URL: http://192.168.1.244:8080/
+LIVE URL (after enabling GitHub Pages):
+https://sobuj889s.github.io/cad-solution-it/
 
-2. SERVER CHALU KORA:
-   - qr-codes/start-test-server.bat e double-click korun.
-   - PC Browser : http://localhost:8080/
-   - Phone WiFi : http://192.168.1.244:8080/
-   - QR Poster  : http://localhost:8080/qr-codes/qr-poster.html
+FINAL PUBLIC QR FILES (qr-codes/ folder):
+- qr-cad-solution-it.png  : PNG image (social media / share)
+- qr-cad-solution-it.svg  : Vector SVG (print / banner / card)
+- qr-poster.html          : Clean printable QR poster card
 
-3. IMPORTANT NOTE:
-   192.168.1.244:8080 ekti local Wi-Fi address.
-   PC chalu & server running thakle ebong eki Wi-Fi e thakle kaj korbe.
-   Shobar jonno (mobile data / baire theke) kaj korate chaile index.html + assets/
-   kono online hosting (Netlify / GitHub Pages / notun folder jemon public_html/connect/)
-   e upload kore sei URL diye final QR code baniye niben.
+HOW TO ENABLE GITHUB PAGES:
+1. Open https://github.com/Sobuj889s/cad-solution-it
+2. Go to Settings -> Pages
+3. Under Branch, select "main" and "/ (root)", then click Save
+4. Wait 1-2 minutes and open https://sobuj889s.github.io/cad-solution-it/
