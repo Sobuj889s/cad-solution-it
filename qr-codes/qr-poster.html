@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>CAD Solution IT | QR Code</title>
+   <style>
+      * {
+         box-sizing: border-box;
+      }
+
+      body {
+         margin: 0;
+         min-height: 100vh;
+         min-height: 100svh;
+         padding: 36px 16px;
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         font-family: Arial, "Noto Sans Bengali", sans-serif;
+         color: #172033;
+         background: linear-gradient(145deg, #eef5ff, #f8fbff 55%, #eafaf4);
+      }
+
+      .qr-card {
+         width: 100%;
+         max-width: 420px;
+         background: #fff;
+         border: 1px solid #e5eaf2;
+         border-radius: 24px;
+         padding: 36px 28px;
+         box-shadow: 0 18px 55px rgba(25, 48, 85, .10);
+         text-align: center;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+      }
+
+      .mark {
+         width: 62px;
+         height: 62px;
+         border-radius: 18px;
+         background: #123d70;
+         color: #fff;
+         display: grid;
+         place-items: center;
+         font-size: 22px;
+         font-weight: 800;
+         letter-spacing: 1px;
+         padding-left: 1px;
+         margin-bottom: 14px;
+      }
+
+      h1 {
+         margin: 0 0 22px;
+         font-size: 24px;
+         color: #123d70;
+         letter-spacing: 0.3px;
+      }
+
+      .qr-box {
+         width: 260px;
+         height: 260px;
+         padding: 12px;
+         border: 2px solid #e5eaf2;
+         border-radius: 18px;
+         background: #fff;
+         margin-bottom: 16px;
+      }
+
+      .qr-box img {
+         width: 100%;
+         height: 100%;
+         display: block;
+      }
+
+      .url {
+         font-family: Consolas, monospace;
+         font-size: 13px;
+         color: #123d70;
+         background: #f2f6fc;
+         padding: 8px 14px;
+         border-radius: 8px;
+         word-break: break-all;
+         margin-bottom: 22px;
+      }
+
+      .actions {
+         width: 100%;
+         display: grid;
+         grid-template-columns: 1fr 1fr;
+         gap: 10px;
+      }
+
+      .btn {
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+         padding: 11px 16px;
+         border-radius: 11px;
+         text-decoration: none;
+         font-size: 14px;
+         font-weight: 700;
+         border: none;
+         cursor: pointer;
+         transition: transform .15s, filter .15s;
+      }
+
+      .btn:hover {
+         transform: translateY(-1px);
+         filter: brightness(1.06);
+      }
+
+      .btn:focus-visible {
+         outline: 3px solid #123d70;
+         outline-offset: 2px;
+      }
+
+      .btn-green {
+         background: #1b8755;
+         color: #fff;
+      }
+
+      .btn-primary {
+         background: #123d70;
+         color: #fff;
+      }
+
+      .btn-secondary {
+         background: #eef3f9;
+         color: #123d70;
+      }
+
+      .print-only-brand {
+         display: none;
+      }
+
+      @media (max-width: 400px) {
+         .qr-card {
+            padding: 28px 20px;
+            border-radius: 20px;
+         }
+
+         .qr-box {
+            width: 220px;
+            height: 220px;
+         }
+
+         h1 {
+            font-size: 22px;
+         }
+      }
+
+      @media print {
+         body {
+            background: #fff;
+            padding: 0;
+         }
+
+         .actions {
+            display: none !important;
+         }
+
+         h1 {
+            margin-bottom: 18px;
+         }
+
+         .qr-card {
+            box-shadow: none;
+            border: 2px solid #123d70;
+            max-width: 460px;
+            padding: 44px 36px;
+         }
+
+         .qr-box {
+            width: 300px;
+            height: 300px;
+            border: none;
+            padding: 0;
+         }
+
+         .print-only-brand {
+            display: block;
+            margin: 6px 0 0;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #657188;
+         }
+      }
+   </style>
+</head>
+
+<body>
+   <section class="qr-card">
+      <div class="mark" aria-hidden="true">CS</div>
+      <h1>CAD SOLUTION IT</h1>
+      <div class="qr-box">
+         <img src="qr-local-test.svg" alt="QR code for http://192.168.1.244:8080/">
+      </div>
+      <div class="url">http://192.168.1.244:8080/</div>
+      <p class="print-only-brand" lang="bn">স্ক্যান করুন এবং আমাদের সাথে যুক্ত থাকুন<br>Facebook · Website · YouTube · WhatsApp</p>
+      <div class="actions">
+         <a class="btn btn-green" href="../index.html" target="_blank">Preview Page</a>
+         <button class="btn btn-primary" onclick="window.print()">Print Poster</button>
+         <a class="btn btn-secondary" href="qr-local-test.png" download>Download PNG</a>
+         <a class="btn btn-secondary" href="qr-local-test.svg" download>Download SVG</a>
+      </div>
+   </section>
+</body>
+
+</html>
