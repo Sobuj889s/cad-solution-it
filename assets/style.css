@@ -19,7 +19,7 @@ body {
     background: linear-gradient(145deg, #eef5ff, #f8fbff 55%, #eafaf4);
 }
 
-.card {
+.ss-cad-solution-card {
     width: 100%;
     max-width: 480px;
     background: #fff;
@@ -30,28 +30,29 @@ body {
     text-align: center;
 }
 
-.mark {
-    width: 68px;
-    height: 68px;
+.ss-cad-solution-mark {
+    width: 80px;
+    height: 80px;
     margin: 0 auto 16px;
-    border-radius: 20px;
-    background: #123d70;
-    color: white;
+    border-radius: 5px;
     display: grid;
     place-items: center;
-    font-size: 24px;
-    font-weight: 800;
-    letter-spacing: 1px;
+    
+    
 }
 
-h1 {
+.ss-cad-solution-title {
     font-size: 27px;
     margin: 0 0 8px;
-    color: #123d70;
+    color: #FF0000;
+}
+.ss-cad-solution-desc {
+    font-size: 14px;
+    font-weight: 500;
 }
 
-.sub {
-    margin: 0 0 26px;
+.ss-cad-solution-sub {
+    margin: 18px 0 26px;
     color: #657188;
     font-size: 15px;
     line-height: 1.6;
